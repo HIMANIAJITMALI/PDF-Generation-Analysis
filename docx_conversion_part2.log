@@ -1,0 +1,74 @@
+INFO:__main__:Converting 5302 articles to DOCX format...
+INFO:__main__:Progress: 100/5302 (1.9%) - Success: 100, Failed: 0
+INFO:__main__:Progress: 200/5302 (3.8%) - Success: 200, Failed: 0
+INFO:__main__:Progress: 300/5302 (5.7%) - Success: 300, Failed: 0
+INFO:__main__:Progress: 400/5302 (7.5%) - Success: 400, Failed: 0
+INFO:__main__:Progress: 500/5302 (9.4%) - Success: 500, Failed: 0
+INFO:__main__:Progress: 600/5302 (11.3%) - Success: 600, Failed: 0
+INFO:__main__:Progress: 700/5302 (13.2%) - Success: 700, Failed: 0
+INFO:__main__:Progress: 800/5302 (15.1%) - Success: 800, Failed: 0
+INFO:__main__:Progress: 900/5302 (17.0%) - Success: 900, Failed: 0
+INFO:__main__:Progress: 1000/5302 (18.9%) - Success: 1000, Failed: 0
+INFO:__main__:Progress: 1100/5302 (20.7%) - Success: 1100, Failed: 0
+INFO:__main__:Progress: 1200/5302 (22.6%) - Success: 1200, Failed: 0
+INFO:__main__:Progress: 1300/5302 (24.5%) - Success: 1300, Failed: 0
+INFO:__main__:Progress: 1400/5302 (26.4%) - Success: 1400, Failed: 0
+INFO:__main__:Progress: 1500/5302 (28.3%) - Success: 1500, Failed: 0
+INFO:__main__:Progress: 1600/5302 (30.2%) - Success: 1600, Failed: 0
+INFO:__main__:Progress: 1700/5302 (32.1%) - Success: 1700, Failed: 0
+INFO:__main__:Progress: 1800/5302 (33.9%) - Success: 1800, Failed: 0
+INFO:__main__:Progress: 1900/5302 (35.8%) - Success: 1900, Failed: 0
+INFO:__main__:Progress: 2000/5302 (37.7%) - Success: 2000, Failed: 0
+INFO:__main__:Progress: 2100/5302 (39.6%) - Success: 2100, Failed: 0
+INFO:__main__:Progress: 2200/5302 (41.5%) - Success: 2200, Failed: 0
+INFO:__main__:Progress: 2300/5302 (43.4%) - Success: 2300, Failed: 0
+INFO:__main__:Progress: 2400/5302 (45.3%) - Success: 2400, Failed: 0
+INFO:__main__:Progress: 2500/5302 (47.2%) - Success: 2500, Failed: 0
+INFO:__main__:Progress: 2600/5302 (49.0%) - Success: 2600, Failed: 0
+INFO:__main__:Progress: 2700/5302 (50.9%) - Success: 2700, Failed: 0
+INFO:__main__:Progress: 2800/5302 (52.8%) - Success: 2800, Failed: 0
+INFO:__main__:Progress: 2900/5302 (54.7%) - Success: 2900, Failed: 0
+INFO:__main__:Progress: 3000/5302 (56.6%) - Success: 3000, Failed: 0
+INFO:__main__:Progress: 3100/5302 (58.5%) - Success: 3100, Failed: 0
+INFO:__main__:Progress: 3200/5302 (60.4%) - Success: 3200, Failed: 0
+INFO:__main__:Progress: 3300/5302 (62.2%) - Success: 3300, Failed: 0
+INFO:__main__:Progress: 3400/5302 (64.1%) - Success: 3400, Failed: 0
+INFO:__main__:Progress: 3500/5302 (66.0%) - Success: 3500, Failed: 0
+INFO:__main__:Progress: 3600/5302 (67.9%) - Success: 3600, Failed: 0
+INFO:__main__:Progress: 3700/5302 (69.8%) - Success: 3700, Failed: 0
+INFO:__main__:Progress: 3800/5302 (71.7%) - Success: 3800, Failed: 0
+INFO:__main__:Progress: 3900/5302 (73.6%) - Success: 3900, Failed: 0
+INFO:__main__:Progress: 4000/5302 (75.4%) - Success: 4000, Failed: 0
+INFO:__main__:Progress: 4100/5302 (77.3%) - Success: 4100, Failed: 0
+INFO:__main__:Progress: 4200/5302 (79.2%) - Success: 4200, Failed: 0
+INFO:__main__:Progress: 4300/5302 (81.1%) - Success: 4300, Failed: 0
+INFO:__main__:Progress: 4400/5302 (83.0%) - Success: 4400, Failed: 0
+INFO:__main__:Progress: 4500/5302 (84.9%) - Success: 4500, Failed: 0
+INFO:__main__:Progress: 4600/5302 (86.8%) - Success: 4600, Failed: 0
+INFO:__main__:Progress: 4700/5302 (88.6%) - Success: 4700, Failed: 0
+INFO:__main__:Progress: 4800/5302 (90.5%) - Success: 4800, Failed: 0
+INFO:__main__:Progress: 4900/5302 (92.4%) - Success: 4900, Failed: 0
+INFO:__main__:Progress: 5000/5302 (94.3%) - Success: 5000, Failed: 0
+INFO:__main__:Progress: 5100/5302 (96.2%) - Success: 5100, Failed: 0
+INFO:__main__:Progress: 5200/5302 (98.1%) - Success: 5200, Failed: 0
+INFO:__main__:Progress: 5300/5302 (100.0%) - Success: 5300, Failed: 0
+INFO:__main__:Progress: 5302/5302 (100.0%) - Success: 5302, Failed: 0
+INFO:__main__:
+Conversion complete!
+INFO:__main__:  Total: 5302
+INFO:__main__:  Success: 5302
+INFO:__main__:  Failed: 0
+INFO:__main__:  Output directory: /Users/himani/Documents/assignment_2/ForensicsDetective/docx_articles
+======================================================================
+Wikipedia Articles to DOCX Converter
+======================================================================
+
+
+======================================================================
+DOCX Conversion Complete
+======================================================================
+  Success: 5302
+  Failed: 0
+  Files: /Users/himani/Documents/assignment_2/ForensicsDetective/docx_articles
+
+✅ All conversions successful!

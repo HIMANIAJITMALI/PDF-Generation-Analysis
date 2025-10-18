@@ -2,29 +2,13 @@
 __pycache__/
 *.py[cod]
 venv/
-*.log
-
-# Large files
-*.pdf
-*.docx
-*.db
 
 # Credentials
 *credentials*.json
 google_credentials.json
 
-# Output directories
-word_pdfs/
-word_pdfs_expanded/
-google_docs_pdfs/
-google_docs_pdfs_expanded/
-html2pdf_pdfs/
-python_pdfs_expanded/
-weasyprint_pdfs/
-docx_articles/
-*_png/
-*.pkl
-
 # IDE
 .DS_Store
 .vscode/
+
+# Note: Including PDFs, DOCX, logs, and output directories for full upload

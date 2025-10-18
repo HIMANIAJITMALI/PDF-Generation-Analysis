@@ -1,0 +1,34 @@
+
+-----
+
+WeasyPrint could not import some external libraries. Please carefully follow the installation steps before reporting an issue:
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#installation
+https://doc.courtbouillon.org/weasyprint/stable/first_steps.html#troubleshooting 
+
+-----
+
+Traceback (most recent call last):
+  File "/Users/himani/Documents/assignment_2/ForensicsDetective/batch_pdf_weasyprint.py", line 19, in <module>
+    from weasyprint import HTML, CSS
+  File "/Users/himani/Documents/assignment_2/ForensicsDetective/venv/lib/python3.13/site-packages/weasyprint/__init__.py", line 433, in <module>
+    from .css import preprocess_stylesheet  # noqa: I001, E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/himani/Documents/assignment_2/ForensicsDetective/venv/lib/python3.13/site-packages/weasyprint/css/__init__.py", line 28, in <module>
+    from .computed_values import COMPUTER_FUNCTIONS
+  File "/Users/himani/Documents/assignment_2/ForensicsDetective/venv/lib/python3.13/site-packages/weasyprint/css/computed_values.py", line 9, in <module>
+    from ..text.ffi import FROM_UNITS, ffi, pango
+  File "/Users/himani/Documents/assignment_2/ForensicsDetective/venv/lib/python3.13/site-packages/weasyprint/text/ffi.py", line 475, in <module>
+    gobject = _dlopen(
+        ffi, 'libgobject-2.0-0', 'gobject-2.0-0', 'gobject-2.0',
+        'libgobject-2.0.so.0', 'libgobject-2.0.dylib', 'libgobject-2.0-0.dll')
+  File "/Users/himani/Documents/assignment_2/ForensicsDetective/venv/lib/python3.13/site-packages/weasyprint/text/ffi.py", line 463, in _dlopen
+    return ffi.dlopen(names[0], flags)  # pragma: no cover
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/himani/Documents/assignment_2/ForensicsDetective/venv/lib/python3.13/site-packages/cffi/api.py", line 150, in dlopen
+    lib, function_cache = _make_ffi_library(self, name, flags)
+                          ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/himani/Documents/assignment_2/ForensicsDetective/venv/lib/python3.13/site-packages/cffi/api.py", line 834, in _make_ffi_library
+    backendlib = _load_backend_lib(backend, libname, flags)
+  File "/Users/himani/Documents/assignment_2/ForensicsDetective/venv/lib/python3.13/site-packages/cffi/api.py", line 829, in _load_backend_lib
+    raise OSError(msg)
+OSError: cannot load library 'libgobject-2.0-0': dlopen(libgobject-2.0-0, 0x0002): tried: 'libgobject-2.0-0' (no such file), '/System/Volumes/Preboot/Cryptexes/OSlibgobject-2.0-0' (no such file), '/opt/homebrew/lib/libgobject-2.0-0' (no such file), '/System/Volumes/Preboot/Cryptexes/OS/opt/homebrew/lib/libgobject-2.0-0' (no such file), '/usr/lib/libgobject-2.0-0' (no such file, not in dyld cache), 'libgobject-2.0-0' (no such file).  Additionally, ctypes.util.find_library() did not manage to locate a library called 'libgobject-2.0-0'

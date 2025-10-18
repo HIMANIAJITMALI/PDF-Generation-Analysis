@@ -1,0 +1,201 @@
+INFO:wikipediaapi:Wikipedia: language=en, user_agent: ForensicsDetective/1.0 (Wikipedia-API/0.8.1; https://github.com/martin-majlis/Wikipedia-API/), extract_format=1
+INFO:__main__:
+Expanding STEM to 2000 articles
+INFO:__main__:  Current: 775, Need: 1225 more
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_mathematicians&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=Lists of mathematicians&pllimit=500
+INFO:__main__:Got 92 articles from List_of_mathematicians
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_mathematics_articles&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=Lists of mathematics topics&pllimit=500
+INFO:__main__:Got 166 articles from List_of_mathematics_articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_mathematical_shapes&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of mathematical shapes&pllimit=500
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of mathematical shapes&pllimit=500&plcontinue=241820|0|Hexaflake
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of mathematical shapes&pllimit=500&plcontinue=241820|0|Tetrakis_hexahedron
+INFO:__main__:Got 1128 articles from List_of_mathematical_shapes
+INFO:__main__:    mathematics: 582 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_physicists&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of physicists&pllimit=500
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of physicists&pllimit=500&plcontinue=23633|0|Johann_Georg_Tralles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of physicists&pllimit=500&plcontinue=23633|0|Veronika_Hubeny
+INFO:__main__:Got 1089 articles from List_of_physicists
+INFO:__main__:    physics: 393 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_computer_scientists&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of computer scientists&pllimit=500
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of computer scientists&pllimit=500&plcontinue=6834|0|Glen_Culler
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of computer scientists&pllimit=500&plcontinue=6834|0|Paul_Robertson_(researcher)
+INFO:__main__:Got 1400 articles from List_of_computer_scientists
+INFO:__main__:    computer_science: 417 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_engineers&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=Lists of engineers&pllimit=500
+INFO:__main__:Got 7 articles from List_of_engineers
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_engineering_branches&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of engineering branches&pllimit=500
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of engineering branches&pllimit=500&plcontinue=13856857|0|Water_resources_engineering
+INFO:__main__:Got 487 articles from List_of_engineering_branches
+INFO:__main__:    engineering: 407 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_biologists&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of biologists&pllimit=500
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of biologists&pllimit=500&plcontinue=59018|0|George_Eliava
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of biologists&pllimit=500&plcontinue=59018|0|Neuroscience
+INFO:__main__:Got 1381 articles from List_of_biologists
+INFO:__main__:    biology: 406 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_chemists&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of chemists&pllimit=500
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of chemists&pllimit=500&plcontinue=80144|0|Karin_Aurivillius
+INFO:__main__:Got 901 articles from List_of_chemists
+INFO:__main__:    chemistry: 412 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_geologists&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of geologists&pllimit=500
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of geologists&pllimit=500&plcontinue=80157|0|Raymond_Thorsteinsson
+INFO:__main__:Got 654 articles from List_of_geologists
+INFO:__main__:    earth_science: 401 articles
+INFO:__main__:
+Expanding Humanities to 1600 articles
+INFO:__main__:  Current: 478, Need: 1122 more
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_historians&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of historians&pllimit=500
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of historians&pllimit=500&plcontinue=104202|0|Denis_Twitchett
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of historians&pllimit=500&plcontinue=104202|0|Historiography_of_Albania
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of historians&pllimit=500&plcontinue=104202|0|Long_nineteenth_century
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of historians&pllimit=500&plcontinue=104202|0|Responsibility_for_the_Russo-Georgian_War
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of historians&pllimit=500&plcontinue=104202|14|Historicity
+INFO:__main__:Got 2471 articles from List_of_historians
+INFO:__main__:    history: 393 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_writers&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=Lists of writers&pllimit=500
+INFO:__main__:Got 133 articles from List_of_writers
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_poets&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of poets&pllimit=500
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of poets&pllimit=500&plcontinue=64618|0|Cirilo_Bautista
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of poets&pllimit=500&plcontinue=64618|0|Gojko_Đogo
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of poets&pllimit=500&plcontinue=64618|0|Judith_Pordon
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of poets&pllimit=500&plcontinue=64618|0|Michael_Hamburger
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of poets&pllimit=500&plcontinue=64618|0|Ruth_Stone
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of poets&pllimit=500&plcontinue=64618|0|Xu_Zhimo
+INFO:__main__:Got 2949 articles from List_of_poets
+INFO:__main__:    literature: 512 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_philosophers&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=Lists of philosophers&pllimit=500
+INFO:__main__:Got 310 articles from List_of_philosophers
+INFO:__main__:    philosophy: 365 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_painters&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=Lists of painters&pllimit=500
+INFO:__main__:Got 117 articles from List_of_painters
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_composers&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=Lists of composers&pllimit=500
+INFO:__main__:Got 69 articles from List_of_composers
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_musicians&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=Lists of musicians&pllimit=500
+INFO:__main__:Got 10 articles from List_of_musicians
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_architects&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of architects&pllimit=500
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of architects&pllimit=500&plcontinue=56162|0|James_Rupert_Miller
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of architects&pllimit=500&plcontinue=56162|0|Vasily_P._Stasov
+INFO:__main__:Got 1006 articles from List_of_architects
+INFO:__main__:    arts: 586 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_religions_and_spiritual_traditions&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of religions and spiritual traditions&pllimit=500
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of religions and spiritual traditions&pllimit=500&plcontinue=39066|0|Donyi-Polo
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of religions and spiritual traditions&pllimit=500&plcontinue=39066|0|Kirpal_Singh
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of religions and spiritual traditions&pllimit=500&plcontinue=39066|0|Persian_mysticism
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of religions and spiritual traditions&pllimit=500&plcontinue=39066|0|Schism
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of religions and spiritual traditions&pllimit=500&plcontinue=39066|0|Yup'ik
+INFO:__main__:Got 2520 articles from List_of_religions_and_spiritual_traditions
+INFO:__main__:    religion: 396 articles
+INFO:__main__:
+Expanding Social_Sciences to 1200 articles
+INFO:__main__:  Current: 348, Need: 852 more
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_psychologists&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of psychologists&pllimit=500
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of psychologists&pllimit=500&plcontinue=199877|0|Norman_Farberow
+INFO:__main__:Got 701 articles from List_of_psychologists
+INFO:__main__:    psychology: 368 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_sociologists&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of sociologists&pllimit=500
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of sociologists&pllimit=500&plcontinue=254243|0|John_Milton_Yinger
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of sociologists&pllimit=500&plcontinue=254243|0|Tommy_Douglas
+INFO:__main__:Got 1067 articles from List_of_sociologists
+INFO:__main__:    sociology: 367 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_economists&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of economists&pllimit=500
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of economists&pllimit=500&plcontinue=10231|0|Henry_Wallich
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of economists&pllimit=500&plcontinue=10231|0|Peter_Thomas_Bauer
+INFO:__main__:Got 1383 articles from List_of_economists
+INFO:__main__:    economics: 371 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_political_scientists&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of political scientists&pllimit=500
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of political scientists&pllimit=500&plcontinue=37559|0|Lewis_Carroll
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of political scientists&pllimit=500&plcontinue=37559|0|Yelyzaveta_Yasko
+INFO:__main__:Got 1004 articles from List_of_political_scientists
+INFO:__main__:    political_science: 374 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_anthropologists&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of anthropologists&pllimit=500
+INFO:__main__:Got 319 articles from List_of_anthropologists
+INFO:__main__:    anthropology: 361 articles
+INFO:__main__:
+Expanding Current_Events to 400 articles
+INFO:__main__:  Current: 187, Need: 213 more
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_companies&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=Lists of companies&pllimit=500
+INFO:__main__:Got 23 articles from List_of_companies
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_social_networking_services&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of social networking services&pllimit=500
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of social networking services&pllimit=500&plcontinue=2872825|0|Vietnam
+INFO:__main__:Got 543 articles from List_of_social_networking_services
+INFO:__main__:    technology: 396 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_21st-century_events&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+WARNING:__main__:List page does not exist: List_of_21st-century_events
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_political_leaders&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+WARNING:__main__:List page does not exist: List_of_political_leaders
+INFO:__main__:    21st_century: 51 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_films&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=Lists of films&pllimit=500
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=Lists of films&pllimit=500&plcontinue=2006447|0|List_of_nonlinear_narrative_films
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=Lists of films&pllimit=500&plcontinue=2006447|14|Films_about_politicians
+INFO:__main__:Got 300 articles from List_of_films
+INFO:__main__:    contemporary_culture: 356 articles
+INFO:__main__:
+Expanding Reference_Technical to 300 articles
+INFO:__main__:  Current: 162, Need: 138 more
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_academic_databases_and_search_engines&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of academic databases and search engines&pllimit=500
+INFO:__main__:Got 390 articles from List_of_academic_databases_and_search_engines
+INFO:__main__:    how_to_guides: 356 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_software_development_philosophies&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of software development philosophies&pllimit=500
+INFO:__main__:Got 239 articles from List_of_software_development_philosophies
+INFO:__main__:    technical_processes: 287 articles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=info&titles=List_of_ISO_standards&inprop=protection|talkid|watched|watchers|visitingwatchers|notificationtimestamp|subjectid|url|readable|preload|displaytitle|varianttitles
+INFO:wikipediaapi:Request URL: https://en.wikipedia.org/w/api.php?format=json&redirects=1&action=query&prop=links&titles=List of ISO standards&pllimit=500
+INFO:__main__:Got 464 articles from List_of_ISO_standards
+INFO:__main__:    standards_methods: 352 articles
+============================================================
+Article List Expander
+Expanding to 5,500+ articles
+============================================================
+
+Current article counts:
+  STEM: 775
+  Humanities: 478
+  Social_Sciences: 348
+  Current_Events: 187
+  Reference_Technical: 162
+Total: 1950
+
+Target: 5500 articles
+Need: 3550 more articles
+
+
+============================================================
+Final article counts:
+  STEM: 3018
+  Humanities: 2252
+  Social_Sciences: 1841
+  Current_Events: 803
+  Reference_Technical: 995
+
+Final Total: 8909 articles
+============================================================
+
+Next step: Run wikipedia_research_collector.py to download articles

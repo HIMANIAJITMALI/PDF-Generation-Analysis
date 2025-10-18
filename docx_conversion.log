@@ -1,0 +1,68 @@
+INFO:__main__:Converting 4752 articles to DOCX format...
+INFO:__main__:Progress: 100/4752 (2.1%) - Success: 100, Failed: 0
+INFO:__main__:Progress: 200/4752 (4.2%) - Success: 200, Failed: 0
+INFO:__main__:Progress: 300/4752 (6.3%) - Success: 300, Failed: 0
+INFO:__main__:Progress: 400/4752 (8.4%) - Success: 400, Failed: 0
+INFO:__main__:Progress: 500/4752 (10.5%) - Success: 500, Failed: 0
+INFO:__main__:Progress: 600/4752 (12.6%) - Success: 600, Failed: 0
+INFO:__main__:Progress: 700/4752 (14.7%) - Success: 700, Failed: 0
+INFO:__main__:Progress: 800/4752 (16.8%) - Success: 800, Failed: 0
+INFO:__main__:Progress: 900/4752 (18.9%) - Success: 900, Failed: 0
+INFO:__main__:Progress: 1000/4752 (21.0%) - Success: 1000, Failed: 0
+INFO:__main__:Progress: 1100/4752 (23.1%) - Success: 1100, Failed: 0
+INFO:__main__:Progress: 1200/4752 (25.3%) - Success: 1200, Failed: 0
+INFO:__main__:Progress: 1300/4752 (27.4%) - Success: 1300, Failed: 0
+INFO:__main__:Progress: 1400/4752 (29.5%) - Success: 1400, Failed: 0
+INFO:__main__:Progress: 1500/4752 (31.6%) - Success: 1500, Failed: 0
+INFO:__main__:Progress: 1600/4752 (33.7%) - Success: 1600, Failed: 0
+INFO:__main__:Progress: 1700/4752 (35.8%) - Success: 1700, Failed: 0
+INFO:__main__:Progress: 1800/4752 (37.9%) - Success: 1800, Failed: 0
+INFO:__main__:Progress: 1900/4752 (40.0%) - Success: 1900, Failed: 0
+INFO:__main__:Progress: 2000/4752 (42.1%) - Success: 2000, Failed: 0
+INFO:__main__:Progress: 2100/4752 (44.2%) - Success: 2100, Failed: 0
+INFO:__main__:Progress: 2200/4752 (46.3%) - Success: 2200, Failed: 0
+INFO:__main__:Progress: 2300/4752 (48.4%) - Success: 2300, Failed: 0
+INFO:__main__:Progress: 2400/4752 (50.5%) - Success: 2400, Failed: 0
+INFO:__main__:Progress: 2500/4752 (52.6%) - Success: 2500, Failed: 0
+INFO:__main__:Progress: 2600/4752 (54.7%) - Success: 2600, Failed: 0
+INFO:__main__:Progress: 2700/4752 (56.8%) - Success: 2700, Failed: 0
+INFO:__main__:Progress: 2800/4752 (58.9%) - Success: 2800, Failed: 0
+INFO:__main__:Progress: 2900/4752 (61.0%) - Success: 2900, Failed: 0
+INFO:__main__:Progress: 3000/4752 (63.1%) - Success: 3000, Failed: 0
+INFO:__main__:Progress: 3100/4752 (65.2%) - Success: 3100, Failed: 0
+INFO:__main__:Progress: 3200/4752 (67.3%) - Success: 3200, Failed: 0
+INFO:__main__:Progress: 3300/4752 (69.4%) - Success: 3300, Failed: 0
+INFO:__main__:Progress: 3400/4752 (71.5%) - Success: 3400, Failed: 0
+INFO:__main__:Progress: 3500/4752 (73.7%) - Success: 3500, Failed: 0
+INFO:__main__:Progress: 3600/4752 (75.8%) - Success: 3600, Failed: 0
+INFO:__main__:Progress: 3700/4752 (77.9%) - Success: 3700, Failed: 0
+INFO:__main__:Progress: 3800/4752 (80.0%) - Success: 3800, Failed: 0
+INFO:__main__:Progress: 3900/4752 (82.1%) - Success: 3900, Failed: 0
+INFO:__main__:Progress: 4000/4752 (84.2%) - Success: 4000, Failed: 0
+INFO:__main__:Progress: 4100/4752 (86.3%) - Success: 4100, Failed: 0
+INFO:__main__:Progress: 4200/4752 (88.4%) - Success: 4200, Failed: 0
+INFO:__main__:Progress: 4300/4752 (90.5%) - Success: 4300, Failed: 0
+INFO:__main__:Progress: 4400/4752 (92.6%) - Success: 4400, Failed: 0
+INFO:__main__:Progress: 4500/4752 (94.7%) - Success: 4500, Failed: 0
+INFO:__main__:Progress: 4600/4752 (96.8%) - Success: 4600, Failed: 0
+INFO:__main__:Progress: 4700/4752 (98.9%) - Success: 4700, Failed: 0
+INFO:__main__:Progress: 4752/4752 (100.0%) - Success: 4752, Failed: 0
+INFO:__main__:
+Conversion complete!
+INFO:__main__:  Total: 4752
+INFO:__main__:  Success: 4752
+INFO:__main__:  Failed: 0
+INFO:__main__:  Output directory: /Users/himani/Documents/assignment_2/ForensicsDetective/docx_articles
+======================================================================
+Wikipedia Articles to DOCX Converter
+======================================================================
+
+
+======================================================================
+DOCX Conversion Complete
+======================================================================
+  Success: 4752
+  Failed: 0
+  Files: /Users/himani/Documents/assignment_2/ForensicsDetective/docx_articles
+
+✅ All conversions successful!
